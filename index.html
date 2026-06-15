@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional E-Portfolio of Riya Kalage - Student at Reva University. Software Developer, Frontend Developer, and Tech Enthusiast.">
+  <meta name="keywords" content="Riya Kalage, Reva University, E-Portfolio, Software Engineer, B.Tech CSE, Frontend Developer, India">
+  <meta name="author" content="Riya Kalage">
+  
+  <title>Riya Kalage | Professional E-Portfolio</title>
+  
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Icon Shortcut -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Animated Background Blobs -->
+  <div class="bg-blobs" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <!-- Header Sticky Navigation -->
+  <header id="header">
+    <nav class="navbar" aria-label="Main Navigation">
+      <a href="#home" class="logo" aria-label="Riya Kalage Logo">
+        <span>Riya</span>
+        <span class="logo-dot" aria-hidden="true"></span>
+      </a>
+      
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#timeline">Journey</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      
+      <div class="nav-actions">
+        <!-- Light/Dark Mode Toggle Button -->
+        <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle light/dark theme">
+          <!-- Sun Icon (shown in dark mode) -->
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <!-- Moon Icon (shown in light mode) -->
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+        
+        <!-- Mobile Menu Toggle -->
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content Area -->
+  <main>
+
+    <!-- Hero Section -->
+    <section id="home" class="reveal active">
+      <div class="hero-wrapper">
+        <div class="hero-content">
+          <span class="hero-tag">Welcome to my Digital Portfolio</span>
+          <h1 class="hero-title">Hi, I'm Riya Kalage</h1>
+          <div class="hero-typed" id="hero-title-type">Student at Reva University</div>
+          <p class="hero-desc">
+            Passionate tech student striving to craft modern, clean web designs and engineer functional, high-performance software solutions. Welcome to my creative and technical space.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">Get in Touch</a>
+            <a href="#projects" class="btn btn-secondary">Explore Work</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="avatar-bg-glow"></div>
+          <div class="avatar-container">
+            <img src="assets/avatar.png" alt="Riya Kalage Illustration Avatar">
+          </div>
+        </div>
+      </div>
+      
+      <!-- Scroll down mouse indicator -->
+      <div class="scroll-indicator-container" aria-hidden="true">
+        <span>Scroll Down</span>
+        <div class="scroll-indicator-mouse">
+          <div class="scroll-indicator-wheel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="reveal">
+      <div class="section-header">
+        <span class="section-subtitle">Discover</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="about-wrapper">
+        <!-- Education / Project stats metrics -->
+        <div class="about-stats">
+          <div class="stat-card glass-panel">
+            <span class="stat-number">2+</span>
+            <span class="stat-label">Years of Coding</span>
+          </div>
+          <div class="stat-card glass-panel">
+            <span class="stat-number">10+</span>
+            <span class="stat-label">Projects Built</span>
+          </div>
+          <div class="stat-card glass-panel">
+            <span class="stat-number">B.Tech</span>
+            <span class="stat-label">Computer Science</span>
+          </div>
+          <div class="stat-card glass-panel">
+            <span class="stat-number">A+</span>
+            <span class="stat-label">Academic Profile</span>
+          </div>
+        </div>
+        
+        <!-- Narrative Profile -->
+        <div class="about-text">
+          <p>
+            I am currently pursuing my education at <strong>Reva University, India</strong>, specializing in computer science concepts. I have a solid understanding of software design principles, algorithms, and web application architectures.
+          </p>
+          <p>
+            My interest lies in building sleek client-side interfaces and optimizing database storage logic. I enjoy turning complex problems into elegant, user-friendly digital designs.
+          </p>
+          
+          <div class="about-info-grid">
+            <div class="info-item">
+              <span class="info-label">University</span>
+              <span class="info-value">Reva University</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Email</span>
+              <span class="info-value"><a href="mailto:kalageriya@gmail.com">kalageriya@gmail.com</a></span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">LinkedIn</span>
+              <span class="info-value"><a href="https://www.linkedin.com/in/riya-kalage-a97a6a412" target="_blank" rel="noopener">riya-kalage-a97a6a412</a></span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Location</span>
+              <span class="info-value">India</span>
+            </div>
+          </div>
+          
+          <div style="margin-top: 1.5rem;">
+            <!-- Downloads the Profile.pdf as the resume! -->
+            <a href="Profile.pdf" download="Riya_Kalage_Resume.pdf" class="btn btn-primary">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Download PDF Resume
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Timeline Journey Section -->
+    <section id="timeline" class="reveal">
+      <div class="section-header">
+        <span class="section-subtitle">Roadmap</span>
+        <h2 class="section-title">Academic Journey</h2>
+      </div>
+      <div class="timeline">
+        <!-- Education Node 1 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-panel">
+            <span class="timeline-date">2024 - Present</span>
+            <h3 class="timeline-title">Bachelor of Technology</h3>
+            <span class="timeline-subtitle">Reva University (CSE)</span>
+            <p class="timeline-desc">
+              Currently pursuing a comprehensive computer science curriculum covering Data Structures, Web Development, Object-Oriented Analysis, Databases, and Software Engineering methodologies.
+            </p>
+          </div>
+        </div>
+        
+        <!-- Education Node 2 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-panel">
+            <span class="timeline-date">2022 - 2024</span>
+            <h3 class="timeline-title">Pre-University Education</h3>
+            <span class="timeline-subtitle">Science & Mathematics Track</span>
+            <p class="timeline-desc">
+              Completed Higher Secondary boards with major focus on Physics, Chemistry, Mathematics, and Computer Science concepts, establishing strong foundational analytical skills.
+            </p>
+          </div>
+        </div>
+
+        <!-- Education Node 3 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-panel">
+            <span class="timeline-date">2024 - Active</span>
+            <h3 class="timeline-title">Independent Development</h3>
+            <span class="timeline-subtitle">Personal Projects & Web Design</span>
+            <p class="timeline-desc">
+              Honed coding skills in vanilla JavaScript, responsive web layout creation, algorithm challenges, and user experience engineering via creative digital experiments.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="reveal">
+      <div class="section-header">
+        <span class="section-subtitle">Competencies</span>
+        <h2 class="section-title">Technical Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <!-- Category 1 -->
+        <div class="skills-category glass-panel">
+          <h3 class="category-title">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+              <polyline points="2 17 12 22 22 17"></polyline>
+              <polyline points="2 12 12 17 22 12"></polyline>
+            </svg>
+            Frontend Web
+          </h3>
+          <div class="skills-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">HTML5 / CSS3</span>
+                <span class="skill-percentage">90%</span>
+              </div>
+              <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="90%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">JavaScript (ES6+)</span>
+                <span class="skill-percentage">85%</span>
+              </div>
+              <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="85%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Responsive Design / UI UX</span>
+                <span class="skill-percentage">80%</span>
+              </div>
+              <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="80%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 2 -->
+        <div class="skills-category glass-panel">
+          <h3 class="category-title">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+              <path d="M3 5V19A9 3 0 0 0 21 19V5"></path>
+              <path d="M3 12A9 3 0 0 0 21 12"></path>
+            </svg>
+            Backend & Systems
+          </h3>
+          <div class="skills-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Python Programming</span>
+                <span class="skill-percentage">80%</span>
+              </div>
+              <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="80%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Node.js Basics</span>
+                <span class="skill-percentage">70%</span>
+              </div>
+              <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="70%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">SQL Databases</span>
+                <span class="skill-percentage">75%</span>
+              </div>
+              <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="75%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 3 -->
+        <div class="skills-category glass-panel">
+          <h3 class="category-title">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polygon points="12 8 8 12 12 16 16 12 12 8"></polygon>
+            </svg>
+            Developer Tools
+          </h3>
+          <div class="skills-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Git & Version Control</span>
+                <span class="skill-percentage">85%</span>
+              </div>
+              <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="85%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">GitHub / GitLab</span>
+                <span class="skill-percentage">80%</span>
+              </div>
+              <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="80%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">VS Code / Dev Tools</span>
+                <span class="skill-percentage">90%</span>
+              </div>
+              <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="90%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="reveal">
+      <div class="section-header">
+        <span class="section-subtitle">Showcase</span>
+        <h2 class="section-title">My Projects</h2>
+      </div>
+
+      <!-- Project Category Filters -->
+      <div class="projects-filters">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="frontend">Frontend</button>
+        <button class="filter-btn" data-filter="python">Python</button>
+        <button class="filter-btn" data-filter="tools">Tools</button>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card glass-panel" data-category="frontend">
+          <div class="project-img-wrapper">
+            <div class="project-tags">
+              <span class="project-tag">HTML/CSS</span>
+              <span class="project-tag">JS</span>
+            </div>
+            <!-- Dynamic Vector Graphic SVG -->
+            <svg viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="250" fill="url(#grad1)"/>
+              <rect x="50" y="40" width="300" height="170" rx="8" fill="#0f172a" fill-opacity="0.8" stroke="white" stroke-opacity="0.2" stroke-width="2"/>
+              <circle cx="70" cy="55" r="5" fill="#ef4444"/>
+              <circle cx="85" cy="55" r="5" fill="#eab308"/>
+              <circle cx="100" cy="55" r="5" fill="#22c55e"/>
+              <rect x="120" y="52" width="160" height="6" rx="3" fill="white" fill-opacity="0.2"/>
+              <rect x="70" y="80" width="120" height="15" rx="3" fill="var(--primary)"/>
+              <rect x="70" y="105" width="260" height="8" rx="2" fill="white" fill-opacity="0.4"/>
+              <rect x="70" y="120" width="200" height="8" rx="2" fill="white" fill-opacity="0.4"/>
+              <rect x="70" y="145" width="60" height="20" rx="10" fill="var(--secondary)"/>
+              <rect x="140" y="145" width="60" height="20" rx="10" fill="white" fill-opacity="0.1" stroke="white" stroke-opacity="0.3"/>
+              <defs>
+                <linearGradient id="grad1" x1="0" y1="0" x2="400" y2="250" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="var(--primary)"/>
+                  <stop offset="1" stop-color="var(--secondary)"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Interactive E-Portfolio</h3>
+            <p class="project-desc">A premium glassmorphic personal resume website highlighting developer skills, interactive timeline milestones, and clean light/dark modes.</p>
+            <div class="project-links">
+              <a href="#" class="project-link" aria-label="View live demo of E-Portfolio">
+                <span>Live Demo</span>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"></path><path d="M10 14 21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg>
+              </a>
+              <a href="https://github.com" target="_blank" rel="noopener" class="project-link" aria-label="View E-Portfolio Github code">
+                <span>Code</span>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card glass-panel" data-category="frontend">
+          <div class="project-img-wrapper">
+            <div class="project-tags">
+              <span class="project-tag">JavaScript</span>
+              <span class="project-tag">API</span>
+            </div>
+            <svg viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="250" fill="url(#grad2)"/>
+              <rect x="70" y="40" width="260" height="170" rx="8" fill="#1e293b" fill-opacity="0.9"/>
+              <circle cx="120" cy="125" r="40" fill="none" stroke="var(--accent)" stroke-width="4"/>
+              <path d="M120 95 v30 h20" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/>
+              <line x1="200" y1="90" x2="290" y2="90" stroke="white" stroke-opacity="0.4" stroke-width="4" stroke-linecap="round"/>
+              <line x1="200" y1="110" x2="270" y2="110" stroke="white" stroke-opacity="0.4" stroke-width="4" stroke-linecap="round"/>
+              <line x1="200" y1="130" x2="250" y2="130" stroke="white" stroke-opacity="0.4" stroke-width="4" stroke-linecap="round"/>
+              <line x1="200" y1="150" x2="280" y2="150" stroke="white" stroke-opacity="0.4" stroke-width="4" stroke-linecap="round"/>
+              <defs>
+                <linearGradient id="grad2" x1="0" y1="0" x2="400" y2="250" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="var(--accent)"/>
+                  <stop offset="1" stop-color="var(--primary)"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Campus Event Portal</h3>
+            <p class="project-desc">A local web dashboard built to organize and register students for workshops, seminars, and hackathons conducted at Reva University.</p>
+            <div class="project-links">
+              <a href="#" class="project-link" aria-label="View live demo of Event Portal">
+                <span>Live Demo</span>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"></path><path d="M10 14 21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg>
+              </a>
+              <a href="https://github.com" target="_blank" rel="noopener" class="project-link" aria-label="View Event Portal Github code">
+                <span>Code</span>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card glass-panel" data-category="python">
+          <div class="project-img-wrapper">
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">Algorithms</span>
+            </div>
+            <svg viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="250" fill="url(#grad3)"/>
+              <rect x="60" y="40" width="280" height="170" rx="6" fill="#0f172a" fill-opacity="0.8"/>
+              <grid x="80" y="60" width="240" height="130" stroke="white" stroke-opacity="0.08" stroke-width="1"/>
+              <!-- Grid Layout Lines -->
+              <line x1="80" y1="80" x2="320" y2="80" stroke="white" stroke-opacity="0.08"/>
+              <line x1="80" y1="100" x2="320" y2="100" stroke="white" stroke-opacity="0.08"/>
+              <line x1="80" y1="120" x2="320" y2="120" stroke="white" stroke-opacity="0.08"/>
+              <line x1="80" y1="140" x2="320" y2="140" stroke="white" stroke-opacity="0.08"/>
+              <line x1="80" y1="160" x2="320" y2="160" stroke="white" stroke-opacity="0.08"/>
+              
+              <line x1="110" y1="60" x2="110" y2="190" stroke="white" stroke-opacity="0.08"/>
+              <line x1="140" y1="60" x2="140" y2="190" stroke="white" stroke-opacity="0.08"/>
+              <line x1="170" y1="60" x2="170" y2="190" stroke="white" stroke-opacity="0.08"/>
+              <line x1="200" y1="60" x2="200" y2="190" stroke="white" stroke-opacity="0.08"/>
+              <line x1="230" y1="60" x2="230" y2="190" stroke="white" stroke-opacity="0.08"/>
+              <line x1="260" y1="60" x2="260" y2="190" stroke="white" stroke-opacity="0.08"/>
+              <line x1="290" y1="60" x2="290" y2="190" stroke="white" stroke-opacity="0.08"/>
+              
+              <!-- Obstacles and Paths -->
+              <rect x="140" y="80" width="30" height="60" fill="var(--accent)" fill-opacity="0.8"/>
+              <rect x="230" y="100" width="30" height="60" fill="var(--accent)" fill-opacity="0.8"/>
+              <circle cx="95" cy="130" r="8" fill="#10b981"/> <!-- Start -->
+              <circle cx="305" cy="110" r="8" fill="#ef4444"/> <!-- End -->
+              
+              <path d="M 95 130 Q 150 170 200 130 T 305 110" fill="none" stroke="var(--secondary)" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 4"/>
+              <defs>
+                <linearGradient id="grad3" x1="0" y1="0" x2="400" y2="250" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="var(--secondary)"/>
+                  <stop offset="1" stop-color="var(--accent)"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Algorithmic Path Finder</h3>
+            <p class="project-desc">A graphical Python application using Pygame to visualize search algorithms (A*, BFS, and Dijkstra's) navigating complex maze grids.</p>
+            <div class="project-links">
+              <a href="#" class="project-link" aria-label="View live demo of Path Finder">
+                <span>Demo Video</span>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"></path><path d="M10 14 21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg>
+              </a>
+              <a href="https://github.com" target="_blank" rel="noopener" class="project-link" aria-label="View Path Finder Github code">
+                <span>Code</span>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card glass-panel" data-category="tools">
+          <div class="project-img-wrapper">
+            <div class="project-tags">
+              <span class="project-tag">HTML</span>
+              <span class="project-tag">CSS</span>
+              <span class="project-tag">Storage</span>
+            </div>
+            <svg viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="250" fill="url(#grad4)"/>
+              <rect x="80" y="40" width="240" height="170" rx="8" fill="#1e293b" fill-opacity="0.9"/>
+              <rect x="100" y="65" width="200" height="30" rx="4" fill="white" fill-opacity="0.1"/>
+              <circle cx="120" cy="80" r="6" fill="var(--primary)"/>
+              <line x1="140" y1="80" x2="260" y2="80" stroke="white" stroke-opacity="0.8" stroke-width="2" stroke-linecap="round"/>
+              
+              <rect x="100" y="110" width="200" height="30" rx="4" fill="white" fill-opacity="0.1"/>
+              <circle cx="120" cy="125" r="6" fill="var(--secondary)"/>
+              <line x1="140" y1="125" x2="240" y2="125" stroke="white" stroke-opacity="0.8" stroke-width="2" stroke-linecap="round"/>
+              
+              <rect x="100" y="155" width="200" height="30" rx="4" fill="white" fill-opacity="0.1"/>
+              <circle cx="120" cy="170" r="6" stroke="white" stroke-opacity="0.4" stroke-width="2" fill="none"/>
+              <line x1="140" y1="170" x2="220" y2="170" stroke="white" stroke-opacity="0.4" stroke-width="2" stroke-linecap="round"/>
+              <defs>
+                <linearGradient id="grad4" x1="0" y1="0" x2="400" y2="250" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="var(--primary)"/>
+                  <stop offset="1" stop-color="var(--accent)"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Personal Goal Board</h3>
+            <p class="project-desc">A productivity dashboard allowing students to organize daily academic objectives, track study slots, and store tasks in local browser memory.</p>
+            <div class="project-links">
+              <a href="#" class="project-link" aria-label="View live demo of Goal Board">
+                <span>Live Demo</span>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"></path><path d="M10 14 21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg>
+              </a>
+              <a href="https://github.com" target="_blank" rel="noopener" class="project-link" aria-label="View Goal Board Github code">
+                <span>Code</span>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="reveal">
+      <div class="section-header">
+        <span class="section-subtitle">Reach Out</span>
+        <h2 class="section-title">Contact Me</h2>
+      </div>
+      <div class="contact-wrapper">
+        <!-- Details Panel -->
+        <div class="contact-info-panel glass-panel">
+          <div class="contact-info-header">
+            <h3>Let's collaborate!</h3>
+            <p>I'm always open to discussing web development projects, hackathon groups, or academic opportunities. Reach out via form or social links!</p>
+          </div>
+          
+          <div class="contact-details">
+            <!-- Email -->
+            <div class="contact-card">
+              <div class="contact-icon-wrapper" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </div>
+              <div class="contact-card-info">
+                <span class="contact-label">Email</span>
+                <a href="mailto:kalageriya@gmail.com" class="contact-value">kalageriya@gmail.com</a>
+              </div>
+            </div>
+            
+            <!-- LinkedIn -->
+            <div class="contact-card">
+              <div class="contact-icon-wrapper" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect width="4" height="12" x="2" y="9"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </div>
+              <div class="contact-card-info">
+                <span class="contact-label">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/riya-kalage-a97a6a412" target="_blank" rel="noopener" class="contact-value">riya-kalage-a97a6a412</a>
+              </div>
+            </div>
+            
+            <!-- Location -->
+            <div class="contact-card">
+              <div class="contact-icon-wrapper" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div class="contact-card-info">
+                <span class="contact-label">Location</span>
+                <span class="contact-value">India</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social circular links -->
+          <div class="contact-socials">
+            <a href="https://www.linkedin.com/in/riya-kalage-a97a6a412" target="_blank" rel="noopener" class="social-circle" aria-label="LinkedIn Profile">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect width="4" height="12" x="2" y="9"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </a>
+            <a href="mailto:kalageriya@gmail.com" class="social-circle" aria-label="Send Email Link">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive Form Panel -->
+        <form class="contact-form glass-panel" id="contact-form" novalidate>
+          <div class="form-group-row">
+            <div class="form-group">
+              <label for="form-name">Name</label>
+              <input type="text" id="form-name" placeholder="John Doe" required>
+            </div>
+            <div class="form-group">
+              <label for="form-email">Email</label>
+              <input type="email" id="form-email" placeholder="john@example.com" required>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="form-subject">Subject</label>
+            <input type="text" id="form-subject" placeholder="Project Discussion" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="form-message">Message</label>
+            <textarea id="form-message" placeholder="Hi Riya, I'd like to collaborate..." required></textarea>
+          </div>
+
+          <div id="form-status-message" class="form-status" aria-live="polite"></div>
+          
+          <button type="submit" class="btn btn-primary" style="margin-top: 0.5rem; align-self: flex-start;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+            Send Message
+          </button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="footer-content">
+      <div class="copyright">
+        &copy; <span id="footer-year">2026</span> Riya Kalage. All rights reserved.
+      </div>
+      <ul class="footer-nav">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#timeline">Journey</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
